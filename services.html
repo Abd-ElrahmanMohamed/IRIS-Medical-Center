@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مركز آيريس الطبي | رعاية طبية متكاملة على مدار الساعة</title>
+    <meta
+      name="description"
+      content="مركز آيريس الطبي — رعاية طبية متكاملة، عناية مركزة، طوارئ على مدار الساعة، وكوادر طبية معتمدة. احجز موعدك الآن."
+    />
+    <meta name="theme-color" content="#0E7490" />
+
+    <!-- Google Fonts: Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Swiper.js -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css"
+    />
+    <link rel="icon" type="image/png" href="./images/iris-star-single.png" />
+
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- ============================== Loading Screen ============================== -->
+    <div id="loader" aria-hidden="true">
+      <div class="loader-wrap">
+        <div class="loader-logo">
+          IRIS <span style="color: #67e8f9">Medical Center</span>
+        </div>
+        <svg
+          class="pulse-loader"
+          viewBox="0 0 220 60"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M0 30 H60 L72 8 L86 52 L98 30 H130 L140 18 L150 42 L160 30 H220"
+          />
+        </svg>
+        <div class="loader-text">جاري تحضير تجربتكم الطبية...</div>
+      </div>
+    </div>
+
+    <!-- ============================== Navbar ============================== -->
+    <header id="navbar">
+      <div class="container nav-inner">
+        <a href="#home" class="logo">
+          <img
+            src="./images/iris-star-single.png"
+            alt="شعار مركز آيريس الطبي"
+            class="logo-image"
+          />
+          <span class="logo-text">مركز آيريس الطبي</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks" aria-label="التنقل الرئيسي">
+          <a href="./index.html">الرئيسية</a>
+          <a href="./about.html" >من نحن</a>
+          <a href="./services.html" class="active">خدماتنا</a>
+          <a href="./doctors.html">أطباؤنا</a>
+          <a href="./testimonials.html">آراء المرضى</a>
+          <a href="./gallery.html">المعرض</a>
+          <a href="./faq.html">الأسئلة الشائعة</a>
+          <a href="./articles.html">المقالات</a>
+          <a href="./contact.html">تواصل معنا</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            class="icon-btn"
+            id="themeToggle"
+            aria-label="تبديل الوضع الليلي"
+            title="الوضع الليلي"
+          >
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <button class="lang-switch" id="langSwitch">EN / عربي</button>
+          <button class="hamburger" id="hamburger" aria-label="القائمة">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div
+      class="mobile-nav-overlay"
+      id="mobileNavOverlay"
+      aria-hidden="true"
+    ></div>
+
+    <main id="main">
+      <!-- ============================== Services ============================== -->
+      <section id="services" class="bg-tint">
+        <div class="container">
+          <div class="section-head" data-aos="fade-up">
+            <span class="eyebrow"
+              ><i class="fa-solid fa-kit-medical"></i> خدماتنا الطبية</span
+            >
+            <h2 class="section-title">رعاية طبية متكاملة تحت سقف واحد</h2>
+            <p class="section-desc">
+              أقسام متخصصة مجهزة بأحدث التقنيات، يشرف عليها نخبة من الاستشاريين
+              لتقديم تشخيص دقيق وخطط علاجية فعّالة.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <div class="service-card" data-aos="fade-up">
+              <div class="service-media">
+                <img
+                  src="./images/8.jpeg"
+                  alt="قسم العناية المركزة"
+                  loading="lazy"
+                />
+              </div>
+              <div class="service-body">
+                <h3>العناية المركزة (ICU)</h3>
+                <p>
+                  مراقبة لحظية على مدار الساعة لحالات المرضى الحرجة، بإشراف فريق
+                  تمريض وأطباء عناية مركزة على أعلى مستوى من الكفاءة.
+                </p>
+                <a class="service-more"
+                  >اقرأ المزيد <i class="fa-solid fa-arrow-left"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="80">
+              <div class="service-media">
+                <img
+                  src="./images/GeneralSurgery.jpg"
+                  alt="قسم المناظير الجراحية"
+                  loading="lazy"
+                />
+              </div>
+              <div class="service-body">
+                <h3>قسم المناظير الجراحية</h3>
+                <p>
+                  وحدة متخصصة لرعاية الأطفال الخدج وحديثي الولادة، مزودة بحاضنات
+                  متطورة وأجهزة مراقبة دقيقة على مدار الساعة.
+                </p>
+                <a class="service-more"
+                  >اقرأ المزيد <i class="fa-solid fa-arrow-left"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="160">
+              <div class="service-media">
+                <img
+                  src="./images/15.jpeg"
+                  alt="سيارات الإسعاف"
+                  loading="lazy"
+                />
+              </div>
+              <div class="service-body">
+                <h3>خدمات الإسعاف</h3>
+                <p>
+                  أسطول إسعاف مجهز بالكامل وفريق طوارئ مدرب، جاهز للاستجابة
+                  السريعة ونقل الحالات الحرجة بأمان تام.
+                </p>
+                <a class="service-more"
+                  >اقرأ المزيد <i class="fa-solid fa-arrow-left"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="service-card" data-aos="fade-up">
+              <div class="service-media">
+                <img
+                  src="./images/photo-1519494080410-f9aa76cb4283.avif"
+                  alt="قسم الطوارئ"
+                  loading="lazy"
+                />
+              </div>
+              <div class="service-body">
+                <h3>قسم الطوارئ</h3>
+                <p>
+                  استقبال فوري للحالات الطارئة على مدار 24 ساعة، مع فرق طبية
+                  متعددة التخصصات جاهزة للتدخل السريع.
+                </p>
+                <a class="service-more"
+                  >اقرأ المزيد <i class="fa-solid fa-arrow-left"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="80">
+              <div class="service-media">
+                <img
+                  src="images/photo-1628595351029-c2bf17511435.avif"
+                  alt="قسم القلب والأوعية الدموية"
+                  loading="lazy"
+                />
+              </div>
+              <div class="service-body">
+                <h3>أمراض القلب والأوعية الدموية</h3>
+                <p>
+                  تشخيص وعلاج شامل لأمراض القلب باستخدام القسطرة التشخيصية
+                  والعلاجية وأحدث أجهزة تخطيط القلب.
+                </p>
+                <a class="service-more"
+                  >اقرأ المزيد <i class="fa-solid fa-arrow-left"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="160">
+              <div class="service-media">
+                <img
+                  src="images/photo-1666214280391-8ff5bd3c0bf0.avif"
+                  alt="قسم الباطنة"
+                  loading="lazy"
+                />
+              </div>
+              <div class="service-body">
+                <h3>الطب الباطني</h3>
+                <p>
+                  متابعة شاملة للأمراض المزمنة كالسكري وضغط الدم واضطرابات
+                  الجهاز الهضمي بخطط علاجية مخصصة لكل مريض.
+                </p>
+                <a class="service-more"
+                  >اقرأ المزيد <i class="fa-solid fa-arrow-left"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="service-card" data-aos="fade-up">
+              <div class="service-media">
+                <img
+                  src="images/photo-1551601651-2a8555f1a136.avif"
+                  alt="غرفة العمليات"
+                  loading="lazy"
+                />
+              </div>
+              <div class="service-body">
+                <h3>الجراحة العامة</h3>
+                <p>
+                  عمليات جراحية دقيقة تُجرى بأحدث تقنيات التنظير الجراحي، بإشراف
+                  نخبة من الجراحين الاستشاريين.
+                </p>
+                <a class="service-more"
+                  >اقرأ المزيد <i class="fa-solid fa-arrow-left"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="80">
+              <div class="service-media">
+                <img
+                  src="images/photo-1579684385127-1ef15d508118.avif"
+                  alt="قسم العظام"
+                  loading="lazy"
+                />
+              </div>
+              <div class="service-body">
+                <h3>جراحة العظام والمفاصل</h3>
+                <p>
+                  علاج إصابات وأمراض العظام والمفاصل والعمود الفقري، وإعادة
+                  تأهيل شاملة لاستعادة الحركة الطبيعية.
+                </p>
+                <a class="service-more"
+                  >اقرأ المزيد <i class="fa-solid fa-arrow-left"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="160">
+              <div class="service-media">
+                <img
+                  src="./images/cathlab-2-630x408.jpg"
+                  alt="قسم القسطره"
+                  loading="lazy"
+                />
+              </div>
+              <div class="service-body">
+                <h3>قسم القسطره</h3>
+                <p>
+                  خدمات قسطرة القلب التشخيصية والعلاجية بأحدث التقنيات، بإشراف
+                  نخبة من الاستشاريين لضمان تشخيص دقيق وتدخل علاجي آمن وفعال.
+                </p>
+                <a class="service-more"
+                  >اقرأ المزيد <i class="fa-solid fa-arrow-left"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="service-card" data-aos="fade-up">
+              <div class="service-media">
+                <img
+                  src="images/photo-1516069677018-378515003435.avif"
+                  alt="قسم الأشعة"
+                  loading="lazy"
+                />
+              </div>
+              <div class="service-body">
+                <h3>الأشعة التشخيصية</h3>
+                <p>
+                  تصوير طبي متقدم يشمل الرنين المغناطيسي والأشعة المقطعية
+                  والموجات فوق الصوتية بدقة تشخيصية عالية.
+                </p>
+                <a class="service-more"
+                  >اقرأ المزيد <i class="fa-solid fa-arrow-left"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="80">
+              <div class="service-media">
+                <img
+                  src="images/photo-1579154204601-01588f351e67.avif"
+                  alt="المختبر الطبي"
+                  loading="lazy"
+                />
+              </div>
+              <div class="service-body">
+                <h3>المختبرات الطبية</h3>
+                <p>
+                  تحاليل طبية شاملة بدقة عالية وسرعة في النتائج، مع إمكانية سحب
+                  العينات من المنزل عند الحاجة.
+                </p>
+                <a class="service-more"
+                  >اقرأ المزيد <i class="fa-solid fa-arrow-left"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="160">
+              <div class="service-media">
+                <img
+                  src="images/photo-1576091160399-112ba8d25d1d.avif"
+                  alt="الرعاية الصحية المنزلية"
+                  loading="lazy"
+                />
+              </div>
+              <div class="service-body">
+                <h3>الرعاية الصحية المنزلية</h3>
+                <p>
+                  خدمات تمريض وعلاج طبيعي وفحوصات دورية تصل إلى منزلك لراحة
+                  المرضى الذين يصعب عليهم التنقل.
+                </p>
+                <a class="service-more"
+                  >اقرأ المزيد <i class="fa-solid fa-arrow-left"></i
+                ></a>
+              </div>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="160">
+              <div class="service-media">
+                <img
+                  src="./images/2116_90.jpeg"
+                  alt="قسم العمليات"
+                  loading="lazy"
+                />
+              </div>
+              <div class="service-body">
+                <h3>قسم العمليات</h3>
+                <p>
+                  خدمات العمليات الجراحية المتقدمة بأحدث التقنيات، بإشراف نخبة
+                  من الاستشاريين لضمان سلامة المرضى ونتائج علاجية متميزة.
+                </p>
+                <a class="service-more"
+                  >اقرأ المزيد <i class="fa-solid fa-arrow-left"></i
+                ></a>
+              </div>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="160">
+              <div class="service-media">
+                <img
+                  src="./images/diagnostic-radiology-1536x1024.jpg.webp"
+                  alt="قسم الاشعه"
+                  loading="lazy"
+                />
+              </div>
+              <div class="service-body">
+                <h3>قسم الاشعه</h3>
+                <p>
+                  خدمات التشخيص بالأشعة المتقدمة بأحدث التقنيات، بإشراف نخبة من
+                  الاستشاريين لضمان دقة النتائج وسلامة المرضى.
+                </p>
+                <a class="service-more"
+                  >اقرأ المزيد <i class="fa-solid fa-arrow-left"></i
+                ></a>
+              </div>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="160">
+              <div class="service-media">
+                <img
+                  src="./images/Home-visit-1024x682.jpeg"
+                  alt="خدمه الزياره المنزليه"
+                  loading="lazy"
+                />
+              </div>
+              <div class="service-body">
+                <h3>خدمه الزياره المنزليه</h3>
+                <p>
+                  خدمات الزيارات المنزلية المتقدمة بأحدث التقنيات، بإشراف نخبة
+                  من الاستشاريين لضمان سلامة المرضى ونتائج علاجية متميزة.
+                </p>
+                <a class="service-more"
+                  >اقرأ المزيد <i class="fa-solid fa-arrow-left"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+<!-- ============================== Why Choose Us ============================== -->
+      <section id="why">
+        <div class="container">
+          <div class="section-head" data-aos="fade-up">
+            <span class="eyebrow"
+              ><i class="fa-solid fa-shield-heart"></i> لماذا آيريس</span
+            >
+            <h2 class="section-title">التميز الذي يستحقه المريض</h2>
+            <p class="section-desc">
+              مجموعة من المقومات التي تجعل من مركز آيريس الطبي وجهتكم الصحية
+              الأولى.
+            </p>
+          </div>
+
+          <div class="why-grid">
+            <div class="why-card" data-aos="zoom-in">
+              <span class="why-icon"><i class="fa-solid fa-clock"></i></span>
+              <h3>طوارئ 24/7</h3>
+              <p>
+                استقبال واستجابة فورية للحالات الطارئة على مدار الساعة طوال أيام
+                الأسبوع.
+              </p>
+            </div>
+            <div class="why-card" data-aos="zoom-in" data-aos-delay="60">
+              <span class="why-icon"
+                ><i class="fa-solid fa-user-doctor"></i
+              ></span>
+              <h3>أطباء ذوو خبرة</h3>
+              <p>
+                نخبة من الاستشاريين والأخصائيين أصحاب الخبرة العلمية والعملية
+                الواسعة.
+              </p>
+            </div>
+            <div class="why-card" data-aos="zoom-in" data-aos-delay="120">
+              <span class="why-icon"
+                ><i class="fa-solid fa-microscope"></i
+              ></span>
+              <h3>تجهيزات حديثة</h3>
+              <p>
+                أجهزة تشخيص وعلاج متطورة تواكب أحدث ما توصل إليه الطب الحديث.
+              </p>
+            </div>
+            <div class="why-card" data-aos="zoom-in" data-aos-delay="180">
+              <span class="why-icon"><i class="fa-solid fa-bolt"></i></span>
+              <h3>استجابة سريعة</h3>
+              <p>
+                فرق طبية جاهزة للتدخل الفوري وتقليل زمن الانتظار إلى أدنى حد
+                ممكن.
+              </p>
+            </div>
+            <div class="why-card" data-aos="zoom-in">
+              <span class="why-icon"
+                ><i class="fa-solid fa-certificate"></i
+              ></span>
+              <h3>كوادر معتمدة</h3>
+              <p>
+                طاقم طبي وتمريضي حاصل على شهادات اعتماد محلية ودولية معترف بها.
+              </p>
+            </div>
+            <div class="why-card" data-aos="zoom-in" data-aos-delay="60">
+              <span class="why-icon"
+                ><i class="fa-solid fa-hand-holding-medical"></i
+              ></span>
+              <h3>سلامة المريض</h3>
+              <p>
+                بروتوكولات صارمة للتحكم بالعدوى وضمان بيئة علاجية آمنة تمامًا.
+              </p>
+            </div>
+            <div class="why-card" data-aos="zoom-in" data-aos-delay="120">
+              <span class="why-icon"
+                ><i class="fa-solid fa-hand-holding-dollar"></i
+              ></span>
+              <h3>رعاية بأسعار عادلة</h3>
+              <p>
+                باقات علاجية مرنة وتعاون مع مختلف شركات التأمين الصحي لراحتكم.
+              </p>
+            </div>
+            <div class="why-card" data-aos="zoom-in" data-aos-delay="60">
+              <span class="why-icon"
+                ><i class="fa-solid fa-user-doctor"></i
+              ></span>
+              <h3>رعاية إنسانية</h3>
+              <p>اهتمام براحة المريض وتقديم تجربة علاجية مميزة.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+
+    <!-- ============================== Footer ============================== -->
+    <footer>
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-about">
+            <div class="footer-logo">
+              <span class="logo-mark"
+                ><i class="fa-solid fa-heart-pulse"></i
+              ></span>
+              مركز آيريس الطبي
+            </div>
+            <p>
+              وجهتكم الصحية الموثوقة، حيث تلتقي الخبرة الطبية بالرعاية الإنسانية
+              لتقديم أفضل تجربة علاجية ممكنة لكم ولعائلتكم.
+            </p>
+            <div class="footer-social">
+              <a
+                href="https://www.facebook.com/profile.php?id=61573288370574"
+                target="_blank"
+                aria-label="فيسبوك"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a
+                href="https://www.instagram.com/iris_medical_center"
+                aria-label="إنستغرام"
+                target="_blank"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a
+                href="https://www.tiktok.com/@iris_medical_center?is_from_webapp=1&sender_device=pc"
+                target="_blank"
+                aria-label="تيك توك"
+                ><i class="fa-brands fa-tiktok"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>روابط سريعة</h4>
+            <ul>
+              <li>
+                <a href="#about"
+                  ><i class="fa-solid fa-chevron-left"></i> من نحن</a
+                >
+              </li>
+              <li>
+                <a href="#doctors"
+                  ><i class="fa-solid fa-chevron-left"></i> أطباؤنا</a
+                >
+              </li>
+              <li>
+                <a href="#gallery"
+                  ><i class="fa-solid fa-chevron-left"></i> المعرض</a
+                >
+              </li>
+              <li>
+                <a href="#articles"
+                  ><i class="fa-solid fa-chevron-left"></i> المدونة الطبية</a
+                >
+              </li>
+              <li>
+                <a href="#contact"
+                  ><i class="fa-solid fa-chevron-left"></i> تواصل معنا</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>خدماتنا</h4>
+            <ul>
+              <li>
+                <a href="#services"
+                  ><i class="fa-solid fa-chevron-left"></i> العناية المركزة</a
+                >
+              </li>
+              <li>
+                <a href="#services"
+                  ><i class="fa-solid fa-chevron-left"></i> الطوارئ</a
+                >
+              </li>
+              <li>
+                <a href="#services"
+                  ><i class="fa-solid fa-chevron-left"></i> القلب والأوعية
+                  الدموية</a
+                >
+              </li>
+              <li>
+                <a href="#services"
+                  ><i class="fa-solid fa-chevron-left"></i> جراحة العظام</a
+                >
+              </li>
+              <li>
+                <a href="#services"
+                  ><i class="fa-solid fa-chevron-left"></i> الرعاية المنزلية</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>النشرة البريدية</h4>
+            <p style="font-size: 14px; color: #94a3b8; margin-bottom: 14px">
+              اشترك لتصلك آخر النصائح الطبية والعروض الصحية.
+            </p>
+            <form class="newsletter-box" onsubmit="return false;">
+              <input
+                type="email"
+                placeholder="بريدك الإلكتروني"
+                aria-label="البريد الإلكتروني للنشرة"
+              />
+              <button type="submit">اشتراك</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 مركز آيريس الطبي. جميع الحقوق محفوظة.</span>
+          <div style="display: flex; gap: 20px">
+            <a href="#">سياسة الخصوصية</a>
+            <a href="#">الشروط والأحكام</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ============================== Floating Buttons ============================== -->
+    <div class="float-stack">
+      <button class="fab fab-top show" id="scrollTop" type="button" aria-label="العودة للأعلى" onclick="window.scrollTo({top:0,left:0,behavior:'smooth'}); document.documentElement.scrollTop=0; document.body.scrollTop=0;">
+        <i class="fa-solid fa-arrow-up"></i>
+      </button>
+      <button
+        class="fab fab-call open-call-modal"
+        id="openCallModal"
+        aria-label="أرقام الاتصال"
+      >
+        <i class="fa-solid fa-phone"></i>
+      </button>
+      <a
+        class="fab fab-whatsapp"
+        href="https://wa.me/201099401413"
+        target="_blank"
+        rel="noopener"
+        aria-label="تواصل عبر واتساب"
+        ><i class="fa-brands fa-whatsapp"></i
+      ></a>
+    </div>
+
+    <!-- ============================== Appointment Modal ============================== -->
+    <div class="modal-overlay" id="appointmentModal">
+      <div
+        class="modal-box"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="apptTitle"
+      >
+        <button class="modal-close" id="modalClose" aria-label="إغلاق">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <h3 id="apptTitle">احجز موعدك الآن</h3>
+        <p>عبّئ البيانات وسيتواصل معك فريقنا لتأكيد الموعد خلال دقائق.</p>
+        <form id="appointmentForm" onsubmit="return false;">
+          <div class="field" style="margin-bottom: 16px">
+            <label for="am-name">الاسم الكامل</label>
+            <input
+              type="text"
+              id="am-name"
+              placeholder="أدخل اسمك الكامل"
+              required
+            />
+          </div>
+          <div class="field" style="margin-bottom: 16px">
+            <label for="am-phone">رقم الهاتف</label>
+            <input
+              type="tel"
+              id="am-phone"
+              placeholder="01xxxxxxxxx"
+              required
+            />
+          </div>
+          <div class="field" style="margin-bottom: 16px">
+            <label for="am-dept">القسم</label>
+            <select id="am-dept">
+              <option>العناية المركزة</option>
+              <option>القلب والأوعية الدموية</option>
+              <option>الأطفال وحديثي الولادة</option>
+              <option>الجراحة العامة والعظام</option>
+              <option>استشارة عامة</option>
+            </select>
+          </div>
+          <div class="field" style="margin-bottom: 22px">
+            <label for="am-date">التاريخ المفضل</label>
+            <input type="date" id="am-date" />
+          </div>
+          <button
+            type="submit"
+            class="btn btn-primary"
+            style="width: 100%; justify-content: center"
+          >
+            تأكيد الحجز
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- ============================== Call Numbers Modal ============================== -->
+    <div class="modal-overlay" id="callModal">
+      <div
+        class="modal-box"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="callModalTitle"
+      >
+        <button class="modal-close" aria-label="إغلاق">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <h3 id="callModalTitle">أرقام المستشفى</h3>
+        <p>اختر الرقم الأقرب إليك واتصل مباشرة للحصول على المساعدة.</p>
+        <div class="call-list">
+          <a href="tel:+201099401413" class="call-item">
+            <span class="call-icon">
+              <i class="fa-brands fa-whatsapp"></i>
+              <i class="fa-solid fa-mobile-screen-button"></i>
+            </span>
+            <span class="call-text">
+              <span class="call-label">واتساب وموبايل</span>
+              <span class="call-number">01099401413</span>
+            </span>
+          </a>
+          <a href="tel:+20233046993" class="call-item">
+            <span class="call-icon"><i class="fa-solid fa-phone"></i></span>
+            <span class="call-text">
+              <span class="call-label">هاتف المستشفى</span>
+              <span class="call-number">0233046993</span>
+            </span>
+          </a>
+          <a href="tel:+20233046994" class="call-item">
+            <span class="call-icon"><i class="fa-solid fa-phone"></i></span>
+            <span class="call-text">
+              <span class="call-label">هاتف المستشفى</span>
+              <span class="call-number">0233046994</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================== Lightbox ============================== -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose" aria-label="إغلاق">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <button class="lightbox-nav prev" id="lightboxPrev" aria-label="السابق">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+      <img id="lightboxImg" src="" alt="صورة المعرض" />
+      <button class="lightbox-nav next" id="lightboxNext" aria-label="التالي">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+    </div>
+
+    <!-- ============================== Cookie Consent ============================== -->
+    <div class="cookie-bar" id="cookieBar">
+      <p>
+        نستخدم ملفات تعريف الارتباط لتحسين تجربتكم في الموقع. بالمتابعة، فإنكم
+        توافقون على <a href="#">سياسة الخصوصية</a> الخاصة بنا.
+      </p>
+      <div class="cookie-actions">
+        <button class="btn btn-outline btn-sm" id="cookieDecline">رفض</button>
+        <button class="btn btn-primary btn-sm" id="cookieAccept">موافق</button>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+  </body>
+</html>

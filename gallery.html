@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مركز آيريس الطبي | رعاية طبية متكاملة على مدار الساعة</title>
+    <meta
+      name="description"
+      content="مركز آيريس الطبي — رعاية طبية متكاملة، عناية مركزة، طوارئ على مدار الساعة، وكوادر طبية معتمدة. احجز موعدك الآن."
+    />
+    <meta name="theme-color" content="#0E7490" />
+
+    <!-- Google Fonts: Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Swiper.js -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css"
+    />
+    <link rel="icon" type="image/png" href="./images/iris-star-single.png" />
+
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- ============================== Loading Screen ============================== -->
+    <div id="loader" aria-hidden="true">
+      <div class="loader-wrap">
+        <div class="loader-logo">
+          IRIS <span style="color: #67e8f9">Medical Center</span>
+        </div>
+        <svg
+          class="pulse-loader"
+          viewBox="0 0 220 60"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M0 30 H60 L72 8 L86 52 L98 30 H130 L140 18 L150 42 L160 30 H220"
+          />
+        </svg>
+        <div class="loader-text">جاري تحضير تجربتكم الطبية...</div>
+      </div>
+    </div>
+
+    <!-- ============================== Navbar ============================== -->
+    <header id="navbar">
+      <div class="container nav-inner">
+        <a href="#home" class="logo">
+          <img
+            src="./images/iris-star-single.png"
+            alt="شعار مركز آيريس الطبي"
+            class="logo-image"
+          />
+          <span class="logo-text">مركز آيريس الطبي</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks" aria-label="التنقل الرئيسي">
+          <a href="./index.html">الرئيسية</a>
+          <a href="./about.html" >من نحن</a>
+          <a href="./services.html" class="active">خدماتنا</a>
+          <a href="./doctors.html">أطباؤنا</a>
+          <a href="./testimonials.html">آراء المرضى</a>
+          <a href="./gallery.html">المعرض</a>
+          <a href="./faq.html">الأسئلة الشائعة</a>
+          <a href="./articles.html">المقالات</a>
+          <a href="./contact.html">تواصل معنا</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            class="icon-btn"
+            id="themeToggle"
+            aria-label="تبديل الوضع الليلي"
+            title="الوضع الليلي"
+          >
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <button class="lang-switch" id="langSwitch">EN / عربي</button>
+          <button class="hamburger" id="hamburger" aria-label="القائمة">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div
+      class="mobile-nav-overlay"
+      id="mobileNavOverlay"
+      aria-hidden="true"
+    ></div>
+
+    <main id="main">
+      <!-- ============================== Gallery ============================== -->
+      <section id="gallery">
+        <div class="container">
+          <div class="section-head" data-aos="fade-up">
+            <span class="eyebrow"
+              ><i class="fa-solid fa-images"></i> معرض الصور</span
+            >
+            <h2 class="section-title">لمحة من داخل مركز آيريس</h2>
+            <p class="section-desc">
+              جولة بصرية في أقسامنا وأجنحتنا المجهزة بأحدث المعايير الطبية.
+            </p>
+          </div>
+
+          <div class="gallery-grid">
+            <div class="gallery-item tall" data-aos="zoom-in">
+              <img src="./images/8.jpeg" alt="العنايه المركزه" />
+              <div class="gallery-overlay">
+                العنايه المركزه <i class="fa-solid fa-expand"></i>
+              </div>
+            </div>
+            <div
+              class="gallery-item wide"
+              data-aos="zoom-in"
+              data-aos-delay="60"
+            >
+              <img src="./images/2116_90.jpeg" alt="غرفة العمليات" />
+              <div class="gallery-overlay">
+                غرفة العمليات <i class="fa-solid fa-expand"></i>
+              </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="120">
+              <img src="./images/15.jpeg" alt="الاسعاف" />
+              <div class="gallery-overlay">
+                الاسعاف<i class="fa-solid fa-expand"></i>
+              </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="180">
+              <img src="./images/12.jpeg" alt="ردهة الاستقبال" />
+              <div class="gallery-overlay">
+                ردهة الاستقبال <i class="fa-solid fa-expand"></i>
+              </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in">
+              <img src="./images/GeneralSurgery.jpg" alt="قسم الجراحة" />
+              <div class="gallery-overlay">
+                قسم الجراحة <i class="fa-solid fa-expand"></i>
+              </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="60">
+              <img src="./images/cathlab-2-630x408.jpg" alt="القسطرة" />
+              <div class="gallery-overlay">
+                قسم القسطرة <i class="fa-solid fa-expand"></i>
+              </div>
+            </div>
+            <div
+              class="gallery-item wide"
+              data-aos="zoom-in"
+              data-aos-delay="120"
+            >
+              <img
+                src="./images/Home-visit-1024x682.jpeg"
+                alt="الزيارات المنزلية"
+              />
+              <div class="gallery-overlay">
+                الزيارات المنزلية <i class="fa-solid fa-expand"></i>
+              </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="180">
+              <img
+                src="./images/diagnostic-radiology-1536x1024.jpg.webp"
+                alt="الأشعة"
+              />
+              <div class="gallery-overlay">
+                قسم الأشعة <i class="fa-solid fa-expand"></i>
+              </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in">
+              <img
+                src="./images/Gemini_Generated_Image_mk5cyfmk5cyfmk5c (1).png"
+                alt="غرفة الأشعة"
+              />
+              <div class="gallery-overlay">
+                غرفة الأشعة <i class="fa-solid fa-expand"></i>
+              </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="60">
+              <img
+                src="./images/photo-1579154204601-01588f351e67.avif"
+                alt="المختبر"
+              />
+              <div class="gallery-overlay">
+                المختبر الطبي <i class="fa-solid fa-expand"></i>
+              </div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="120">
+              <img
+                src="./images/photo-1576091160399-112ba8d25d1d.avif"
+                alt="الرعاية المنزلية"
+              />
+              <div class="gallery-overlay">
+                الرعاية المنزلية <i class="fa-solid fa-expand"></i>
+              </div>
+            </div>
+            <div
+              class="gallery-item tall"
+              data-aos="zoom-in"
+              data-aos-delay="180"
+            >
+              <img
+                src="./images/photo-1579684385127-1ef15d508118.avif"
+                alt="قسم العظام"
+              />
+              <div class="gallery-overlay">
+                قسم العظام <i class="fa-solid fa-expand"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+
+    <!-- ============================== Footer ============================== -->
+    <footer>
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-about">
+            <div class="footer-logo">
+              <span class="logo-mark"
+                ><i class="fa-solid fa-heart-pulse"></i
+              ></span>
+              مركز آيريس الطبي
+            </div>
+            <p>
+              وجهتكم الصحية الموثوقة، حيث تلتقي الخبرة الطبية بالرعاية الإنسانية
+              لتقديم أفضل تجربة علاجية ممكنة لكم ولعائلتكم.
+            </p>
+            <div class="footer-social">
+              <a
+                href="https://www.facebook.com/profile.php?id=61573288370574"
+                target="_blank"
+                aria-label="فيسبوك"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a
+                href="https://www.instagram.com/iris_medical_center"
+                aria-label="إنستغرام"
+                target="_blank"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a
+                href="https://www.tiktok.com/@iris_medical_center?is_from_webapp=1&sender_device=pc"
+                target="_blank"
+                aria-label="تيك توك"
+                ><i class="fa-brands fa-tiktok"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>روابط سريعة</h4>
+            <ul>
+              <li>
+                <a href="#about"
+                  ><i class="fa-solid fa-chevron-left"></i> من نحن</a
+                >
+              </li>
+              <li>
+                <a href="#doctors"
+                  ><i class="fa-solid fa-chevron-left"></i> أطباؤنا</a
+                >
+              </li>
+              <li>
+                <a href="#gallery"
+                  ><i class="fa-solid fa-chevron-left"></i> المعرض</a
+                >
+              </li>
+              <li>
+                <a href="#articles"
+                  ><i class="fa-solid fa-chevron-left"></i> المدونة الطبية</a
+                >
+              </li>
+              <li>
+                <a href="#contact"
+                  ><i class="fa-solid fa-chevron-left"></i> تواصل معنا</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>خدماتنا</h4>
+            <ul>
+              <li>
+                <a href="#services"
+                  ><i class="fa-solid fa-chevron-left"></i> العناية المركزة</a
+                >
+              </li>
+              <li>
+                <a href="#services"
+                  ><i class="fa-solid fa-chevron-left"></i> الطوارئ</a
+                >
+              </li>
+              <li>
+                <a href="#services"
+                  ><i class="fa-solid fa-chevron-left"></i> القلب والأوعية
+                  الدموية</a
+                >
+              </li>
+              <li>
+                <a href="#services"
+                  ><i class="fa-solid fa-chevron-left"></i> جراحة العظام</a
+                >
+              </li>
+              <li>
+                <a href="#services"
+                  ><i class="fa-solid fa-chevron-left"></i> الرعاية المنزلية</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>النشرة البريدية</h4>
+            <p style="font-size: 14px; color: #94a3b8; margin-bottom: 14px">
+              اشترك لتصلك آخر النصائح الطبية والعروض الصحية.
+            </p>
+            <form class="newsletter-box" onsubmit="return false;">
+              <input
+                type="email"
+                placeholder="بريدك الإلكتروني"
+                aria-label="البريد الإلكتروني للنشرة"
+              />
+              <button type="submit">اشتراك</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 مركز آيريس الطبي. جميع الحقوق محفوظة.</span>
+          <div style="display: flex; gap: 20px">
+            <a href="#">سياسة الخصوصية</a>
+            <a href="#">الشروط والأحكام</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ============================== Floating Buttons ============================== -->
+    <div class="float-stack">
+      <button class="fab fab-top show" id="scrollTop" type="button" aria-label="العودة للأعلى" onclick="window.scrollTo({top:0,left:0,behavior:'smooth'}); document.documentElement.scrollTop=0; document.body.scrollTop=0;">
+        <i class="fa-solid fa-arrow-up"></i>
+      </button>
+      <button
+        class="fab fab-call open-call-modal"
+        id="openCallModal"
+        aria-label="أرقام الاتصال"
+      >
+        <i class="fa-solid fa-phone"></i>
+      </button>
+      <a
+        class="fab fab-whatsapp"
+        href="https://wa.me/201099401413"
+        target="_blank"
+        rel="noopener"
+        aria-label="تواصل عبر واتساب"
+        ><i class="fa-brands fa-whatsapp"></i
+      ></a>
+    </div>
+
+    <!-- ============================== Appointment Modal ============================== -->
+    <div class="modal-overlay" id="appointmentModal">
+      <div
+        class="modal-box"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="apptTitle"
+      >
+        <button class="modal-close" id="modalClose" aria-label="إغلاق">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <h3 id="apptTitle">احجز موعدك الآن</h3>
+        <p>عبّئ البيانات وسيتواصل معك فريقنا لتأكيد الموعد خلال دقائق.</p>
+        <form id="appointmentForm" onsubmit="return false;">
+          <div class="field" style="margin-bottom: 16px">
+            <label for="am-name">الاسم الكامل</label>
+            <input
+              type="text"
+              id="am-name"
+              placeholder="أدخل اسمك الكامل"
+              required
+            />
+          </div>
+          <div class="field" style="margin-bottom: 16px">
+            <label for="am-phone">رقم الهاتف</label>
+            <input
+              type="tel"
+              id="am-phone"
+              placeholder="01xxxxxxxxx"
+              required
+            />
+          </div>
+          <div class="field" style="margin-bottom: 16px">
+            <label for="am-dept">القسم</label>
+            <select id="am-dept">
+              <option>العناية المركزة</option>
+              <option>القلب والأوعية الدموية</option>
+              <option>الأطفال وحديثي الولادة</option>
+              <option>الجراحة العامة والعظام</option>
+              <option>استشارة عامة</option>
+            </select>
+          </div>
+          <div class="field" style="margin-bottom: 22px">
+            <label for="am-date">التاريخ المفضل</label>
+            <input type="date" id="am-date" />
+          </div>
+          <button
+            type="submit"
+            class="btn btn-primary"
+            style="width: 100%; justify-content: center"
+          >
+            تأكيد الحجز
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- ============================== Call Numbers Modal ============================== -->
+    <div class="modal-overlay" id="callModal">
+      <div
+        class="modal-box"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="callModalTitle"
+      >
+        <button class="modal-close" aria-label="إغلاق">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <h3 id="callModalTitle">أرقام المستشفى</h3>
+        <p>اختر الرقم الأقرب إليك واتصل مباشرة للحصول على المساعدة.</p>
+        <div class="call-list">
+          <a href="tel:+201099401413" class="call-item">
+            <span class="call-icon">
+              <i class="fa-brands fa-whatsapp"></i>
+              <i class="fa-solid fa-mobile-screen-button"></i>
+            </span>
+            <span class="call-text">
+              <span class="call-label">واتساب وموبايل</span>
+              <span class="call-number">01099401413</span>
+            </span>
+          </a>
+          <a href="tel:+20233046993" class="call-item">
+            <span class="call-icon"><i class="fa-solid fa-phone"></i></span>
+            <span class="call-text">
+              <span class="call-label">هاتف المستشفى</span>
+              <span class="call-number">0233046993</span>
+            </span>
+          </a>
+          <a href="tel:+20233046994" class="call-item">
+            <span class="call-icon"><i class="fa-solid fa-phone"></i></span>
+            <span class="call-text">
+              <span class="call-label">هاتف المستشفى</span>
+              <span class="call-number">0233046994</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================== Lightbox ============================== -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose" aria-label="إغلاق">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <button class="lightbox-nav prev" id="lightboxPrev" aria-label="السابق">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+      <img id="lightboxImg" src="" alt="صورة المعرض" />
+      <button class="lightbox-nav next" id="lightboxNext" aria-label="التالي">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+    </div>
+
+    <!-- ============================== Cookie Consent ============================== -->
+    <div class="cookie-bar" id="cookieBar">
+      <p>
+        نستخدم ملفات تعريف الارتباط لتحسين تجربتكم في الموقع. بالمتابعة، فإنكم
+        توافقون على <a href="#">سياسة الخصوصية</a> الخاصة بنا.
+      </p>
+      <div class="cookie-actions">
+        <button class="btn btn-outline btn-sm" id="cookieDecline">رفض</button>
+        <button class="btn btn-primary btn-sm" id="cookieAccept">موافق</button>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
